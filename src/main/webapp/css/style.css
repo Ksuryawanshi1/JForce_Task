@@ -1,0 +1,214 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #222;
+    background: #f7f7f7;
+}
+
+a {
+    color: #3156d4;
+    text-decoration: none;
+}
+
+.page-center {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 16px;
+}
+
+.box {
+    width: 320px;
+    padding: 28px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.box.wide {
+    width: 460px;
+}
+
+.box.dashboard {
+    width: min(900px, 96vw);
+}
+
+h2 {
+    margin: 0 0 22px;
+    text-align: center;
+    font-size: 24px;
+}
+
+h3 {
+    margin: 24px 0 12px;
+    font-size: 17px;
+}
+
+form {
+    margin: 0;
+}
+
+input,
+select,
+textarea,
+button {
+    width: 100%;
+    margin-bottom: 12px;
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+label {
+    display: block;
+    margin: 0 0 6px;
+    font-weight: bold;
+}
+
+button,
+.button-link,
+.tab-link {
+    background: #e2e2e2;
+    color: #222;
+    border: 1px solid #bbb;
+    cursor: pointer;
+    text-align: center;
+}
+
+button:hover,
+.button-link:hover,
+.tab-link:hover {
+    background: #d2d2d2;
+}
+
+.small-text,
+.hint {
+    text-align: center;
+    font-size: 12px;
+}
+
+.hint {
+    color: #666;
+    line-height: 1.5;
+}
+
+.message {
+    padding: 10px;
+    border-radius: 3px;
+    font-size: 13px;
+}
+
+.error {
+    background: #ffe7e7;
+    color: #9b1c1c;
+}
+
+.success {
+    background: #e6f8ea;
+    color: #146c2e;
+}
+
+.top-bar {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 28px;
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+.tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.tabs button {
+    margin: 0;
+}
+
+.tab-link {
+    display: block;
+    padding: 13px;
+    border-radius: 3px;
+}
+
+.tabs .active {
+    border: 3px solid #333;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+th,
+td {
+    padding: 10px;
+    border: 1px solid #ccc;
+    text-align: left;
+    vertical-align: top;
+    font-size: 13px;
+}
+
+th {
+    background: #eee;
+}
+
+.actions {
+    display: flex;
+    gap: 6px;
+}
+
+.actions form,
+.actions button,
+.actions .button-link {
+    width: auto;
+    margin: 0;
+}
+
+.actions button,
+.actions .button-link {
+    padding: 7px 10px;
+    font-size: 12px;
+    border-radius: 3px;
+}
+
+.empty {
+    text-align: center;
+    color: #666;
+}
+
+.feedback-text {
+    padding: 14px;
+    background: #f4f4f4;
+    border: 1px solid #ddd;
+    white-space: pre-wrap;
+}
+
+@media (max-width: 560px) {
+    .box,
+    .box.wide {
+        width: 100%;
+    }
+
+    .top-bar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

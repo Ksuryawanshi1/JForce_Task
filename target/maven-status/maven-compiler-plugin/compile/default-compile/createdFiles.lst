@@ -1,0 +1,12 @@
+com\jforce\feedback\controller\SessionHelper.class
+com\jforce\feedback\repository\UserRepository.class
+com\jforce\feedback\service\AuthService.class
+com\jforce\feedback\controller\UserFeedbackController.class
+com\jforce\feedback\model\Role.class
+com\jforce\feedback\model\AppUser.class
+com\jforce\feedback\CustomerFeedbackApplication.class
+com\jforce\feedback\repository\FeedbackRepository.class
+com\jforce\feedback\service\FeedbackService.class
+com\jforce\feedback\controller\AdminController.class
+com\jforce\feedback\controller\AuthController.class
+com\jforce\feedback\model\Feedback.class
